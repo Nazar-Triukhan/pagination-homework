@@ -1,0 +1,25 @@
+.list {
+  outline: 1px solid red;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  width: 800px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+
+.btn {
+  background-color: red;
+  border-radius: 8px;
+  margin: 30px auto 0;
+  padding: 15px 30px;
+  font-size: 24px;
+  display: block;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+/*# sourceMappingURL=pagination-homework.2cdaf7bc.css.map */

@@ -1,0 +1,2 @@
+let e=document.querySelector(".list"),t=document.querySelector(".btn"),n=1;function a(e){return fetch(`https://pixabay.com/api/?key=55914722-15bc7f8b19294807aa7335c95&q&image_type=photo&page=${e}&per_page=9`).then(e=>e.json())}function i(t){let n=t.map(({largeImageURL:e,tags:t})=>`<img src="${e}" alt="${t}">`).join("");e.insertAdjacentHTML("beforeend",n)}t.addEventListener("click",()=>{a(++n).then(e=>{if(9*n>=e.totalHits){t.style.disablet=!1;return}i(e.hits)})}),a(n).then(e=>i(e.hits));
+//# sourceMappingURL=pagination-homework.f738303a.js.map
